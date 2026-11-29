@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stroop Task</title>
+  <link rel="stylesheet" href="https://unpkg.com/jspsych@8.4.0/css/jspsych.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="jspsych-target">
+  </main>
+
+  <!-- Response mapping: stays on screen for the whole experiment -->
+  <footer id="key-map" aria-label="Response keys">
+    <span><kbd>R</kbd> red</span>
+    <span><kbd>G</kbd> green</span>
+    <span><kbd>B</kbd> blue</span>
+    <span><kbd>Y</kbd> yellow</span>
+  </footer>
+  <link rel="icon" href="data:,">
+ 
+  <script src="https://cdn.jsdelivr.net/npm/jspsych@8.4.0"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@jspsych/plugin-html-keyboard-response@2"></script>
+  <script src="config.js"></script>
+  <script src="experiment.js"></script>
+</body>
+</html>
